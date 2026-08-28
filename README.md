@@ -1,6 +1,8 @@
+<img width="1377" height="938" alt="image" src="https://github.com/user-attachments/assets/d5ade146-b689-4e57-a699-fdd50eb9ee7a" />
+
 # Crafted Depths
 
-A dark-mode **incremental crafting game** built with **Python + PyQt6**. Harvest raw materials, refine them through a deep cross-tier recipe tree, automate with upgrades, and push your chain to the endgame **Void** tier.
+A dark-mode **incremental crafting game** built with **Python + PyQt6**. Harvest raw materials, refine them through a deep cross-tier recipe tree, automate with upgrades, and push your chain to the endgame **Void** tier. Warming this game is addictive.
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-%233776AB) ![PyQt6](https://img.shields.io/badge/PyQt6-6-green) ![License](https://img.shields.io/badge/License-MIT-yellow)
 
