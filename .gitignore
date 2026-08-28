@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+venv/
+.venv/
+.python-version
+
+# Game runtime artifacts
+crafted_depths_save.json
+*_save.json
+crafted_depths.log
+*.log
+*.bak
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
